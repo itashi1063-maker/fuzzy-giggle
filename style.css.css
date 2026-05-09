@@ -1,0 +1,101 @@
+body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: sans-serif; 
+    background-color: #f2f2f2; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    overflow: hidden; 
+    transition: 0.3s; 
+}
+
+.container { 
+    width: 100%; 
+    max-width: 420px; 
+    background: white; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    overflow: hidden; 
+    transition: 0.3s; 
+}
+
+.header { 
+    background-color: #1b4b9e; 
+    padding: 15px 10px; 
+    text-align: center; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    transition: 0.3s; 
+}
+
+.header img { 
+    width: 320px; 
+    height: auto; 
+    filter: drop-shadow(0px 3px 5px rgba(0,0,0,0.2)); 
+}
+
+.content { 
+    padding: 30px 25px; 
+    text-align: center; 
+}
+
+input, select { 
+    width: 100%; 
+    padding: 16px; 
+    margin-bottom: 15px; 
+    border: 1px solid #ccc; 
+    border-radius: 8px; 
+    font-size: 16px; 
+    box-sizing: border-box; 
+    outline: none; 
+}
+
+/* وضع الهكر */
+.hacker-mode { background-color: #000 !important; color: #0f0 !important; }
+.hacker-container { background-color: #111 !important; border: 2px solid #0f0 !important; box-shadow: 0 0 20px #0f0 !important; }
+.hacker-header { background-color: #003300 !important; }
+.hacker-text { color: #0f0 !important; text-shadow: 0 0 5px #0f0; font-family: 'Courier New', Courier, monospace; }
+
+/* تأثير الاهتزاز */
+@keyframes shake {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    10% { transform: translate(-1px, -2px) rotate(-1deg); }
+    30% { transform: translate(3px, 2px) rotate(0deg); }
+    50% { transform: translate(-1px, 2px) rotate(-1deg); }
+    100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+.shaking { animation: shake 0.2s infinite; }
+
+.otp-display { 
+    font-size: 45px; 
+    font-weight: bold; 
+    letter-spacing: 10px; 
+    color: #1b4b9e; 
+    background: #fdfdfd; 
+    padding: 25px; 
+    border-radius: 12px; 
+    margin: 20px 0; 
+    font-family: 'Courier New', Courier, monospace; 
+    border: 2px solid #eee; 
+}
+
+.btn { 
+    width: 100%; 
+    padding: 18px; 
+    border: none; 
+    border-radius: 12px; 
+    font-size: 20px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    transition: 0.1s; 
+}
+
+.btn-blue { background-color: #4a90e2; color: white; box-shadow: 0 6px 0 #357abd; }
+.btn-green { background-color: #21d3a6; color: white; box-shadow: 0 6px 0 #18a381; }
+
+#verify-screen, #payment-screen, #final-screen, #submit-otp-btn, #gem-selection-screen { 
+    display: none; 
+}
